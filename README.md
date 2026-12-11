@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/notsugat" target="blank"><img src="https://img.shields.io/twitter/follow/notsugat?logo=twitter&style=for-the-badge" alt="notsugat" /></a> </p>
 
-- 🔭 I’m currently working on startup
+- 🔭 I’m currently working at CarePilot. My work GitHub account is [@sugat-care](https://github.com/sugat-care).
 
 - 📫 How to reach me **sugatsujakhu@gmail.com**
 
